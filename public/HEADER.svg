@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110" role="img" aria-labelledby="title desc">
+  <title id="title">TECHNOVA</title>
+  <desc id="desc">Logotipo de TECHNOVA</desc>
+  <defs>
+    <linearGradient id="brand" x1="78" y1="8" x2="172" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#43d3f1"/>
+      <stop offset="0.46" stop-color="#087db8"/>
+      <stop offset="1" stop-color="#0b1b67"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(77 6)">
+    <path d="M8 4h74l21 21-39 39-18-18 27-27H43L8 4Z" fill="url(#brand)" />
+    <path d="M8 4h74l21 21-39 39-18-18 27-27H43L8 4Z" fill="none" stroke="#082e68" stroke-opacity=".28" stroke-width="1.5"/>
+    <path d="M43 19h27l24 24-39 39-8-8 31-31-18-18H54L43 19Z" fill="#087eb7" opacity=".95"/>
+    <path d="M0 4h42l-8 11H13L0 4Zm13 11h34l-18 49H16l17-38H13l0-11Z" fill="#0b3d91"/>
+    <path d="M25 15h29l-7 9H30l-5-9Zm5 9h18l-17 40H20l10-40Z" fill="#1499d1"/>
+  </g>
+
+  <text x="180" y="102" text-anchor="middle"
+    fill="#26344e"
+    font-family="Inter, Montserrat, Arial, sans-serif"
+    font-size="28"
+    font-weight="800"
+    letter-spacing="3.8">TECHNOVA</text>
+</svg>
